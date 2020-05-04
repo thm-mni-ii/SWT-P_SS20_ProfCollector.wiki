@@ -8,7 +8,7 @@ Information about how you can interact with your database through Unity is provi
 
 After you created a database you can connect it through the URL:
 
-`FirebaseApp.DefaultInstance.SetEditorDatabaseUrl("https://mmo-spiel-1920.firebaseio.com"); //setup database url`
+`FirebaseApp.DefaultInstance.SetEditorDatabaseUrl("https://mmo-spiel-1920.firebaseio.com");`
 
 ## How data is stored
 A firebase database is a cloud-hosted JSON tree, which means our data is stored in JSON objects.
