@@ -3,7 +3,8 @@ During our last meeting yesterday (2.05.20) we
 decided to choose the following Headers as our first tasks 
 during a period of two week till our next meeting.
 
-### Komisches Pocker (or something like this):
+### Komisches Pocker (or something like this)
+**Punkte **zeigen die "Wichtigkeit" an
 * Verschiedene Diagramme (Use-Case/Klassen/Aktivitäts) **13**
 * Spielregeln **5**  
 * Kanbanboard aufsetzen  
