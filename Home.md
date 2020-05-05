@@ -14,6 +14,6 @@ Sehe Sidebar rechts
 * FirebaseDB
 
 ### Organisatorisch
-**Betreuer:** Dennis Priefer, Leon Peuling, Juri Helmut  
+**Betreuer:** [Leon Peuling](https://github.com/orgs/thm-mni-ii/people/LeonPeulings), [Juri Helmut](https://github.com/redcubeman)  
 **Kickoff:** April 2020
 
