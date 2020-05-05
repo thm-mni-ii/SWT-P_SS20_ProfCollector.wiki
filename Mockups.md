@@ -10,5 +10,6 @@ during a period of two week till our next meeting.
 * Einarbeitung in Unity/Framework **20**  
 * Firebase Datenbank aufsetzen etc. **13**  
 * Einigung auf Stil/Dokumentation  
-* Mirror Einarbeitung **20**  
+* Mirror Einarbeitung **20**
+
 \* **Punkte** zeigen die "Wichtigkeit" an
