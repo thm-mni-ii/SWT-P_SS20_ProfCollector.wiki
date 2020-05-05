@@ -2,4 +2,5 @@
 
 ## Allgemein
 
-* test
+* Idee
+* Regeln
