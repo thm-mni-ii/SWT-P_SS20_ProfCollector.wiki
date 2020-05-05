@@ -4,7 +4,7 @@ decided to choose the following Headers as our first tasks
 during a period of two week till our next meeting.
 
 ### Komisches Pocker (or something like this)
-**Punkte **zeigen die "Wichtigkeit" an
+**Punkte** zeigen die "Wichtigkeit" an
 * Verschiedene Diagramme (Use-Case/Klassen/Aktivitäts) **13**
 * Spielregeln **5**  
 * Kanbanboard aufsetzen  
