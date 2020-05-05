@@ -14,7 +14,6 @@ Sehe Sidebar rechts
 * FirebaseDB
 
 ### Organisatorisch
-Betreuer: Dennis Priefer, Leon Peuling, Juri Helmut
-Kickoff: April 2020
-
+**Betreuer:** Dennis Priefer, Leon Peuling, Juri Helmut  
+**Kickoff:** April 2020
 
