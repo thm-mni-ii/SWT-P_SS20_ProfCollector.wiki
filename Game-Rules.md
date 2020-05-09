@@ -17,7 +17,8 @@ Da das Spiel so unter Umständen sehr lange dauert, empfiehlt es sich, eine Zeit
 Supertrumpf gilt weniger als ein [Glücksspiel](https://de.wikipedia.org/wiki/Gl%C3%BCcksspiel) als vielmehr ein [Strategiespiel](https://de.wikipedia.org/wiki/Strategiespiel) mit Zufallselementen. Die besten Gewinnmöglichkeiten hat die Person, die gerade die Spielrunde beginnt, da sie die für diese Runde entscheidende Fahrzeugkenngröße bestimmt. Dabei ist es von Vorteil die technischen Eigenschaften der abgebildeten Automodelle zu kennen sowie deren Bedeutung im Vergleich zu denen der anderen Fahrzeuge. Da die Karten bis zum Feststehen des Gewinners nicht gemischt werden, besteht die strategische Herausforderung auch darin, sich einzuprägen oder zumindest zu ahnen, welche Karten die Mitspieler gerade aufweisen.
 
 
-# Quartett _(vielleicht könnte später auch realsiert werden)_
+# Quartett
+_(traditionelle Variant des Spieles; vielleicht könnte später auch realsiert werden, `delete` wenn nicht)_
 ## Quartett Regeln
 Ein Set Quartett Karten besteht größtenteils aus acht Quartetten und enthält in Summe 32 Karten. Welche Karten jeweils zu einem Quartett zusammengehören, wird durch Symbole oder einen Index angezeigt.
 
