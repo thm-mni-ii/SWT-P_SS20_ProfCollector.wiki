@@ -1,4 +1,4 @@
-## Inhalt
+## Contents
 
 ### Allgemein
 * [Idee](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Idee-des-Projektes)
