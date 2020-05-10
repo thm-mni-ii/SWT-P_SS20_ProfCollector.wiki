@@ -1,11 +1,11 @@
 ## Contents
 
-### Allgemein
-* [Idee](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Idee-des-Projektes)
-* [Spielregeln](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
+### General
+* [Idea](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Idee-des-Projektes)
+* [Game Rules](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
 * [Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mockups)
 
-### Details/Technisch
+### Technical
 * [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mirror)
 * [Firebase Realtime DB](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Firebase-Realtime-Database)
 
