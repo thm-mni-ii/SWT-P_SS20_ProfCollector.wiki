@@ -8,6 +8,7 @@
 - We rate these goals with points depending on their estimated difficulty.
 - After the meeting the goals are made into issues on the project board.
 - In the group meetings we will discuss, how we will work on these issues and who is responsible for what.
+- At the end of a sprint, the sprint issues are turned into a page in this wiki and a short summary is written, about how the sprint went.
 
 ## Project board workflow
 - If a developer starts working on a issue he puts it into **_In Progress_** on the board.
