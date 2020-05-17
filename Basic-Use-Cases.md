@@ -1,72 +1,72 @@
-Übersicht über die Use-Cases des ProfCollectors:
+# **Overview Use-Cases ProfCollector:**
 
-___Spiel___
+## ___Game___
 
-UC1: Spieler können ein Deck wählen (eventuell Teil des Menüs).
+UC1: Player can choose a deck(maybe part of menu).
 
-UC2: Die Decks können/müssen gemischt werden.
+UC2: Decks can be mixed.
 
-UC3: Die Karten der Spieler können verglichen werden.
+UC3: Cards can be compared.
 
-UC4: Es gibt Runden (Beginn = Zufall, ansonsten für Spieler X aktuell am zug: x gewinnt => x bleibt am Zug, sonst y am Zug)
+UC4: Round-based-system (Begin = coincidence, else x's turn: x wins => x keeps next turn, otherwise y gets turn).
 
-UC5: Spieler haben die Möglichkeit die Attribute der aktuellen Karte einzusehen.
+UC5: Possibility of looking at the stats of current card.
 
-UC6: Spieler können Attribute in ihrer Runde wählen.
+UC6: Player can choose an attribute in current turn.
 
-UC7: Gespielte Karten werden aussortiert.
+UC7: Played cards are sorted out.
 
-UC8: Karten müssen zu Beginn einer Runde gezogen werden (nächste des Zufallsdecks).
+UC8: Next cards from deck are pulled at the begin of turn (from mixed Deck).
 
-UC9: Spieler können Gewinnen/Verlieren.
+UC9: Player can loose/win.
 
-UC10: Spieler müssen zu Beginn des Spiels eine Karte als Gewinn setzen.
+UC10: At gamestart each player must bet a card as price.
 
-UC11: Es gibt ein Punktesystem, derjenige mit den meisten Punkten am Ende des Spiels gewinnt die gesetzte Karte des Gegners.
+UC11: There is an point-base-system, player with most points at end of the game wins card from opponent.
 
-UC12: Die Punkte können eingesehen werden bzw werden aktualisiert.
+UC12: Ponits can be viewed/are refreshed.
 
-UC13: Es können Bonuskarten gesetzt werden (z.B. Rundenbooster, auch in Runde des Gegners).
+UC13: Player can use booster (i.e. Roundbooster, even in opponents turn).
 
-UC14: Das Menü kann vom Spiel aus geöffnet werden.
+UC14: Menu can be opend ingame.
 
-(UC15: Eventuell Gesten/Text als Reaktion auf Rundenverlauf)
+(UC15: Gestures/Messages during game).
 
-___Spielmenü/Lobby___
+## ___Gamemenu/Lobby___
 
-UC16: Spieler können sich miteinander Verbinden
+UC16: Player can connect with each other.
 
-UC17: Spieler können ein Spiel suchen/die Suche abbrechen.
+UC17: Player can search for games or abort search.
 
-UC18: Es müssen Fehlverbindungen/Timings behandelt werden.
+UC18: Networkconnection problems need to be "fixed" such as timing problem and similary.
 
-UC19: Spieler können das Spiel starten (Zustand "Bereit")
+UC19: Player can start game/get ready (State "Ready").
 
-UC20: Spieler können das Spiel beenden
+UC20: Player can stop game.
 
-UC21: Das globale Inventar des Spielers kann eingesehen werden.
+UC21: Global inventory from player can be viewed.
 
-UC22.1: Es können Spieleinstellungen getroffen werden (max/min. Deckgröße, eventuell verbotene Karten etc).
+UC22.1: Gamesettings (max/min. size of deck, maybe forbidden cards).
 
-(UC22.2 Karten werden automatisch aus Deck gerechnet (Deckgröße neu messen etc.)
+(UC22.2 Decksize automatically resized).
 
-UC23: Spieler können sich "rematchen"
+UC23: Player can rematch, add each other.
 
 
-___Framework___
+## ___Framework___
 
-UC24: Karten müssen fest ins Framework eingebaut werden
+UC24: Make cards a fixed component of framework.
 
-UC25: Es gibt die Möglichkeit Kartenpackages zu kaufen (mit Coins oä.).
+UC25: Possibility of buying cards with coins.
 
-UC26: Die genannten Packages sowie die Automaten für den Kauf müssen eingebaut/entwickelt werden.
+UC26: Packages and card-machines to buy these need to be designed/implemented.
 
-UC27: Coins kann man in Minispielen erhalten.
+UC27: Coins can be gathered in minigames.
 
-UC28: Es muss ein Inventar für die Spieler entwickelt werden (samt Zugriff/Speicherung etc). 
+UC28: Developing an inventory for players with access, saving and more. 
 
-UC29: Spieler können Karten tauschen/verkaufen --- verkauf über Automaten mit Festpreisen.
+UC29: Player can deceive/sell cards --- selling handled at card-machines.
 
-UC30: Globale/Freundschafts Statistiken können eingesehen werden.
+UC30: Global/Friend stats.
 
-UC31: Challanges können gestartet werden --- Preise.
+UC31: Challanges can be started --- Winning prices.
