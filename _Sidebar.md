@@ -3,6 +3,7 @@
 ### General
 * [Idea](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Idee-des-Projektes)
 * [Game Rules](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
+* [Basic Use-Cases](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Basic-Use-Cases)
 
 ### Technical
 * [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mirror)
