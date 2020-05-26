@@ -24,7 +24,7 @@ UC10: At gamestart each player must bet a card as price.
 
 UC11: There is an point-base-system, player with most points at end of the game wins card from opponent.
 
-UC12: Ponits can be viewed/are refreshed.
+UC12: Points can be viewed/are refreshed.
 
 UC13: Player can use booster (i.e. Roundbooster, even in opponents turn).
 
