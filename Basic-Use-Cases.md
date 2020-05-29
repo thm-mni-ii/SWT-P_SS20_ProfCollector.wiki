@@ -67,7 +67,7 @@
 
  - UC28: Developing an inventory for players with access, saving and more. 
 
- - UC16: Player can connect with each other.
+ - ~UC16: Player can connect with each other.~
 
  - UC17: Player can host a room for games or join a room.
 
