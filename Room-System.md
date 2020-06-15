@@ -1,4 +1,4 @@
-# Room-System
+# Room System
 ## Idea
 We need a system that allows players to host and join into rooms for a certain game.  
 In these rooms players wait until the minimum amount of players is reached and every players is ready, upon which the game is started.
