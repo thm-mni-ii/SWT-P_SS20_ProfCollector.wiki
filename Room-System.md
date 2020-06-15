@@ -11,9 +11,15 @@ Changes that may occurr:
   A player hosts a *Room*. He sends all necessary data to the server, which creates the room for him and adds him as a 
   *RoomPlayer*.  
    Upon receiving the updated list of the rooms, the player will see, that he is in a room and join this room.
+
 - **Joining**  
   A players joins a *Room*. He sends all necessary data to the server, which adds him as a RoomPlayer.  
   Upon receiving the updated list of the rooms, the player will see, that he is in a room and join this room.
+
+- **Ready Change**  
+  A player sets himself as ready or not ready. He sends all necessary data to the server, which sets his state.  
+  Upon receiving the updated list of the rooms, the player will see, that he is ready or not and update his GUI.
+
 - **Leaving**  
   A player leaves a *Room*. He sends all necessary data to the server.
   - If the player, was the host of the room, the room is closed.
