@@ -18,3 +18,4 @@
 * [1. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
 * [2. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/2.-Sprint)
 * [3. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/3.-Sprint)
+* [4. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/4.-Sprint)
