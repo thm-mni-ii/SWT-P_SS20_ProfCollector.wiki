@@ -20,6 +20,8 @@
 
  - ~UC9: Player can loose/win.~
 
+ - UC33: Player go back to the framework after end of game
+
 ### Priority Level 3
  
  - ~UC2: Decks can be mixed.~
