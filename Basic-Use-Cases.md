@@ -79,6 +79,8 @@
 
 ### Priority Level 3
 
+ - UC32: Players can trade cards
+
  - UC29: Player can deceive/sell cards --- selling handled at card-machines.
 
  - UC30: Global/Friend stats.
