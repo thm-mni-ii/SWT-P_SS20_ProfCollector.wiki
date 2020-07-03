@@ -4,25 +4,25 @@
 
 ### Priority level 1
 
- - UC6: Player can choose an attribute in current turn.
+ - ~UC6: Player can choose an attribute in current turn.~
 
- - UC3: Cards can be compared.
+ - ~UC3: Cards can be compared.~
 
- - UC4: Round-based-system (Begin = coincidence, else x's turn: x wins => x keeps next turn, otherwise y gets turn).
+ - ~UC4: Round-based-system (Begin = coincidence, else x's turn: x wins => x keeps next turn, otherwise y gets turn).~
 
- - UC8: Next cards from deck are pulled at the begin of turn (from mixed Deck).
+ - ~UC8: Next cards from deck are pulled at the begin of turn (from mixed Deck).~
 
 ### Priority Level 2
 
- - UC5: Possibility of looking at the stats of current card.
+ - ~UC5: Possibility of looking at the stats of current card.~
 
- - UC7: Played cards are sorted out.
+ - ~UC7: Played cards are sorted out.~
 
- - UC9: Player can loose/win.
+ - ~UC9: Player can loose/win.~
 
 ### Priority Level 3
  
- - UC2: Decks can be mixed.
+ - ~UC2: Decks can be mixed.~
 
  - UC10: At gamestart each player must bet a card as price.
 
@@ -48,13 +48,9 @@
 
 ### Priority Level 2
 
- - UC18: Networkconnection problems need to be "fixed" such as timing problem and similary.
-
- - UC20: Player can stop game.
-
  - UC22.1: Gamesettings (max/min. size of deck, maybe forbidden cards).
 
- - (UC22.2 Decksize automatically resized).
+ - ~(UC22.2 Decksize automatically resized).~
 
  - UC23: Player can rematch, add each other.
 
@@ -63,15 +59,15 @@
 
 ### Priority Level 1
 
- - UC24: Make cards a fixed component of framework.
+ - ~UC24: Make cards a fixed component of framework.~
 
- - UC28: Developing an inventory for players with access, saving and more. 
+ - ~UC28: Developing an inventory for players with access, saving and more.~ 
 
  - ~UC16: Player can connect with each other.~
 
- - UC17: Player can host a room for games or join a room.
+ - ~UC17: Player can host a room for games or join a room.~
 
- - UC19: Player can start game/get ready (State "Ready").
+ - ~UC19: Player can start game/get ready (State "Ready").~
 
 ### Priority Level 2
 
