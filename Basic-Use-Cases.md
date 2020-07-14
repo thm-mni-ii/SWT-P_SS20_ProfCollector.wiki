@@ -20,7 +20,7 @@
 
  - ~UC9: Player can loose/win.~
 
- - UC33: Player go back to the framework after end of game
+ - ~UC33: Player go back to the framework after end of game~
 
 ### Priority Level 3
  
@@ -46,7 +46,7 @@
 
  - UC21: Cards from player inventory are shown.
 
- - UC1: Player can build a deck.
+ - ~UC1: Player can build a deck.~
 
 ### Priority Level 2
 
@@ -75,9 +75,7 @@
 
  - UC27: Coins can be gathered in minigames.
 
- - UC26: Packages and card-machines to buy these need to be designed/implemented.
-
- - UC25: Possibility of buying cards with coins.
+ - ~UC25: Possibility of buying cards with coins.~
 
 ### Priority Level 3
 
