@@ -6,7 +6,7 @@ The _Profcollecor_ itself is a trump card based game and our initial topic will 
 
 <u>Our two main goals throughout the project are:</u>
 * Futher developement of the framework
-* Development of the Profcollecor trump game
+* Development of the Profcollector trump game
 
 ### Minimum Requirements
 * Trading cards can be gained as reward
