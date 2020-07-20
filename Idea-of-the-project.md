@@ -3,7 +3,7 @@ In combination with the already existing framework of the SSWTP-Team/s players s
 With the trading cards (at least **20** in a '**Deck**') players can play the '_Profcollector_' minigame.
 The _Profcollecor _itself is a trump card based game and our initial topic will be 'popular scientists'. Other topics can be implemented upon need.
 
-Our two main goals throughout the project are:
+_Our two main goals throughout the project are:_
 * Futher developement of the framework
 * Development of the Profcollecor trump game
 
