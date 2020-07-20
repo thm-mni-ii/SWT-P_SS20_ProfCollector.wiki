@@ -1,3 +1,5 @@
+### Tags
+
 * \<summary\> : used to describe type or Member (Class)
 
 * \<remarks\> : used as complement description (Details) 
@@ -38,6 +40,6 @@
 
 * \<inheritdoc\> : used to inherit XML documentation from classes/interfaces and more
 
-** Examples and more documentation
+### Examples and more documentation
 
    https://docs.microsoft.com/de-de/dotnet/csharp/codedoc
