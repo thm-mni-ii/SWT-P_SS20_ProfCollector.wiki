@@ -14,7 +14,7 @@ If there is a bet the players put their card in the middle and the next round de
 If one player has no cards left, the game is over for him and the remaining players keep on playing until all but one have no cards left.
 The player who has remaining cards wins!
 
-Since this could end in a not ending game, its usefull to set a time limit. If so the player with the most cards left at the end of the timer wins the game.
+Since this could end in a not ending game, its usefull to set a time limit. If so the player with the most cards left at the end of the timer wins.
 
 ## Game strategy
 Supertrumpf gilt weniger als ein [Glücksspiel](https://de.wikipedia.org/wiki/Gl%C3%BCcksspiel) als vielmehr ein [Strategiespiel](https://de.wikipedia.org/wiki/Strategiespiel) mit Zufallselementen. Die besten Gewinnmöglichkeiten hat die Person, die gerade die Spielrunde beginnt, da sie die für diese Runde entscheidende Fahrzeugkenngröße bestimmt. Dabei ist es von Vorteil die technischen Eigenschaften der abgebildeten Automodelle zu kennen sowie deren Bedeutung im Vergleich zu denen der anderen Fahrzeuge. Da die Karten bis zum Feststehen des Gewinners nicht gemischt werden, besteht die strategische Herausforderung auch darin, sich einzuprägen oder zumindest zu ahnen, welche Karten die Mitspieler gerade aufweisen.
