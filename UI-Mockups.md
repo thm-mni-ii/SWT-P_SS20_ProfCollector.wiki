@@ -2,7 +2,7 @@
 
 ![Profcollector_gameboard](images/Mockup_Profcollector-gameboard.png)
 
-Each player sees the front side of his card with sprite and attributes
+               Each player sees the front side of his card with sprite and attributes
 
 ### Inventory overlay
 
