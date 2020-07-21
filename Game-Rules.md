@@ -4,8 +4,8 @@ There are many varieties of the game and especially according the topic. As an e
 Therefor many only know it as **'Car trump'**
 
 ## Game rules
-Two or more player can play the game together. At the beginning the decks are mixed and by default each player recieves a card. 
-Then the acctual game starts and one of the players can choose any **attribute** of his card. These attributes, in terms of an car tump game, are such as the acceleration, the horse power of the car or the number of cylinder.
+Two or more player can play the game together. At the beginning the decks are mixed and by default each player recieves a deck of cards. 
+Then the acctual game starts and one of the players can choose any **attribute** of his first card of the deck. These attributes, in terms of an car tump game, are such as the acceleration, the horse power of the car or the number of cylinder.
 The other players then have to call the values (from called attribute) of their card.
 The player with the 'best' Values will win the cards of the other. 
 Commonly the highest values are the best, but this can differ.
@@ -19,27 +19,6 @@ Since this could end in a not ending game, its usefull to set a time limit. If s
 ## Game strategy
 Trumb is not a [gambling game](https://de.wikipedia.org/wiki/Gl%C3%BCcksspiel) but a [strategy game](https://de.wikipedia.org/wiki/Strategiespiel) with randomized components. The player that chooses the attribute for the current turn, can select the best value and by this can control the game flow. The player has also the possibility to guess which cards are left in the round because the decks are only mixed once at game start.
 
-# Quartett
-_(traditionelle Variant des Spieles; vielleicht könnte später auch realsiert werden, `delete` wenn nicht)_
-## Quartett Regeln
-Ein Set Quartett Karten besteht größtenteils aus acht Quartetten und enthält in Summe 32 Karten. Welche Karten jeweils zu einem Quartett zusammengehören, wird durch Symbole oder einen Index angezeigt.
-
-### Ziel des Spiels
-Im klassischen Quartett muss jeder Spieler versuchen möglichst viele Quartette zu sammeln. Ein Quartett erhält man indem man die vier zusammengehörige Karten sammelt. Wer am Ende die meisten Kartensets aufzeigen kann, hat das Spiel gewonnen.
-
-### Die allgemeinen Quartett Regeln
-Zuerst werden die Quartettkarten ordentlich durchgemischt und komplett an alle Spieler reihum verteilt. Dabei kann es vorkommen, dass ein Spieler mehr Karten erhält. Dies bleibt aber ohne Konsequenzen.
-
-Der Spieler links neben dem Geber beginnt das Spiel. Dieser sieht sich alle seine Karten an und fragt einen beliebigen Mitspieler nach einer eindeutig identifizierbaren Karte, die ihm zur Bildung eines Quartetts fehlt. Ein Spieler darf dabei nur nach Karten eines Quartetts fragen, wenn er von diesem bereits eine besitzt. Sofern der gefragte Spieler diese Karte in seinem Deck hat, so muss er sie aushändigen und der Fragende darf weiter nach Karten fragen.
-
-Hat der Gefragte Spieler aber die Karte nicht, so ist dieser an der Reihen und darf seine Mitspieler nach Karten fragen. Hat ein Spieler ein vollständiges Quartett zusammen, so legt er dieses offen vor sich auf den Tisch. Besitzt ein Spieler keine Karten mehr, so ist aus dem Spiel und sein linker Nachbar darf weiter nach Karten fragen.
-
-Der Spieler der am Ende die meisten vollständigen Quartette gesammelt hat, gewinnt.
-
-**Beispiel:**
-Spieler A hat bereits zu Beginn des Spiels vom Geber drei Karten eines Quartetts erhalten. Ihm fehlt also noch die vierte Karte, um dieses Quartett zu vervollständigen. Daher fragt Spieler A einen seiner Mitspieler ob dieser diese Karte hat (z.B. „Sven, hast du den Schellen-Siebener?“).
-Der Gefragte Spieler besitzt diese Karte und gibt sie Spieler A, welche weiter nach Karten fragt, bis ihm der erste keine mehr geben kann. Dann ist dieser Spieler an der Reihe.
-
-### Die Quartett Regeln zu zweit
-Zunächst wird der Kartestapel gut durchgemischt. Es werden auch beim Spiel zu zweit alle Karten des Quartetts verwendet. Dann werden abwechselnd verdeckt Karten an die beiden Spieler ausgeteilt. Jeder Spieler erhält Zehn Karten. Die restlichen Karten werden verdeckt in die Mitte des Tisches gelegt und dienen als sog. „Talon“, d.h. diese Karten werden erst im Laufe des Spiels eingebracht.
-Erhält ein Spieler von seinem Gegenüber nicht die Karte nach der er gefragt hat, da sein Mitspieler sie nicht besitzt, so muss dieser sich die oberste Karte des Talon Stapels nehmen. Ansonsten folgen die Regeln für ein Spiel zu zweit den allgemeinen Regeln.
+### Goal
+In classical trump games each player tries to gather all cards so that the others lose their cards.
+By doing so one will win.
