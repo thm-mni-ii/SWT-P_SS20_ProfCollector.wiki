@@ -1,6 +1,6 @@
 # Super trump
 _Super_ **trump** is a classic game based on a card game called ['Live or die' / in the US known as 'War'] (https://de.wikipedia.org/wiki/Bataille_royale).
-There are many varieties of the Game and especially according the topic of the game. As an example many people know the _classic_ version with cars.
+There are many varieties of the game and especially according the topic. As an example many people know the _classic_ version with cars.
 Therefor many only know it as **'Car trump'**
 
 ## Game rules
@@ -17,8 +17,7 @@ The player who has remaining cards wins!
 Since this could end in a not ending game, its usefull to set a time limit. If so the player with the most cards left at the end of the timer wins.
 
 ## Game strategy
-Supertrumpf gilt weniger als ein [Glücksspiel](https://de.wikipedia.org/wiki/Gl%C3%BCcksspiel) als vielmehr ein [Strategiespiel](https://de.wikipedia.org/wiki/Strategiespiel) mit Zufallselementen. Die besten Gewinnmöglichkeiten hat die Person, die gerade die Spielrunde beginnt, da sie die für diese Runde entscheidende Fahrzeugkenngröße bestimmt. Dabei ist es von Vorteil die technischen Eigenschaften der abgebildeten Automodelle zu kennen sowie deren Bedeutung im Vergleich zu denen der anderen Fahrzeuge. Da die Karten bis zum Feststehen des Gewinners nicht gemischt werden, besteht die strategische Herausforderung auch darin, sich einzuprägen oder zumindest zu ahnen, welche Karten die Mitspieler gerade aufweisen.
-
+Trumb is not a [gambling game](https://de.wikipedia.org/wiki/Gl%C3%BCcksspiel) but a [strategy game](https://de.wikipedia.org/wiki/Strategiespiel) with randomized components. The player that chooses the attribute for the current turn, can select the best value and by this can control the game flow. The player has also the possibility to guess which cards are left in the round because the decks are only mixed once at game start.
 
 # Quartett
 _(traditionelle Variant des Spieles; vielleicht könnte später auch realsiert werden, `delete` wenn nicht)_
