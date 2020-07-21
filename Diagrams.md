@@ -9,3 +9,5 @@ The intersection between both are the **Card class** because they are needed in 
 ### State diagram
 
 ![Profcollector_state_diagram](images/State_diagram.jpg)
+
+The picture above represents how the game cycle of the profcolletor works. Fist of all their is the problem that a user could lose connection asynchronously and because of that the game can end in each state. But the main flow looks like this. At the beginn one player starts and chooses an attribute. If the player wins he's the one choosing the attribute in the next round. Else the opponent chooses next. If one of them has no cards left the game ends.
