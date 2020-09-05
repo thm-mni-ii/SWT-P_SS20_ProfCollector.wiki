@@ -91,7 +91,7 @@ For more options you have to create a structure of rows and elements like the fo
 
 #### Currently this system supports 3 types of GUI elements:
   - Labels
-  - Dropdown Menues
+  - [Dropdown Menues](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Dropdown)
   - Sliders
 
 #### There are three rules for rows and elements:
