@@ -8,6 +8,7 @@
 * [UI Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/UI-Mockups)
 * [Networking](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Networking)
 * [Room System](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Room-System)
+* [CRM](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/CRS-(Customizable-Room-System))
 
 ### Technical
 * [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mirror)
