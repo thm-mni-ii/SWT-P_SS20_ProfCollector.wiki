@@ -110,6 +110,7 @@ To create player lobby options go to your games database entry in the Firebase a
 The framework currently supports the following options:
   - normal -> No additional features
   - cardOffer -> Players must bet a card to play
+  - teams -> Players can choose a team
 
 
 
