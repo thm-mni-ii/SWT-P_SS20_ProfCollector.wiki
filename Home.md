@@ -1,5 +1,7 @@
 ## SWT-P_SS20_ProfCollector Wiki
 
+![](https://user-images.githubusercontent.com/62216336/93018817-f3c60680-f5d2-11ea-94dd-a59727d6db02.png)
+
 ### Structure of the wiki
 - General
 - Technical
