@@ -2,7 +2,6 @@
 
 ### General
 * [Idea](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Idea-of-the-project)
-* [Game Rules](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
 * [Basic Use-Cases](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Basic-Use-Cases)
 * [Diagrams](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Diagrams)
 * [UI Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/UI-Mockups)
@@ -14,6 +13,8 @@
 * [Trading Cards](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Trading-Cards)
 
 ### ProfCollector
+
+* [Game Rules](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
 
 ### Technical
 * [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mirror)
