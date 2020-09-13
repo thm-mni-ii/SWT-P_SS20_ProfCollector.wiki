@@ -8,9 +8,9 @@
 * [UI Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/UI-Mockups)
 
 ### Features
-* [Networking](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Networking)
+* [Minigame Interaction](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Networking)
 * [Room System](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Room-System)
-* [CRM](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/CRS-(Customizable-Room-System))
+* [CRS](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/CRS-(Customizable-Room-System))
 * [Trading Cards](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Trading-Cards)
 
 ### Technical
