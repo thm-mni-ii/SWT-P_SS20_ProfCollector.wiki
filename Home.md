@@ -6,7 +6,7 @@
 * Download our release
 * Go into Framework/(Your OS)/
   * Windows: Start the *Framework.exe*
-  * Linux: Start the *Framework.x86_64* (may need to be modified to be executable)
+  * Linux: Start the *Framework.x86_64* (may need to be modified to be executable (aswell as the *.x86_64* files of the minigames))
   * MacOS: Start the *Framework* app
 * (**Disclaimer**: If you want to run the framework multiple times on the same device,
   please create a second copy of the release and start it from there.)
