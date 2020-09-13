@@ -53,7 +53,11 @@ For this only the path to the .exe of the game had to be updated.
 
 
 ## Implementation
-The implementation of the system is shown in this video: https://www.youtube.com/watch?v=b-6ObHm_GGI  
+The implementation of the system is shown in the following videos:  
+1. https://www.youtube.com/watch?v=b-6ObHm_GGI (Initial Idea)
+2. https://www.youtube.com/watch?v=8e3KgSs9_Qc&ab_channel=JohnBeinecke (Update)
+3. https://www.youtube.com/watch?v=U71ITH78-GU&ab_channel=JohnBeinecke (CRM)
+
 It relies on three files:
 - #### GameServer.cs:  
   Extension of Mirror's *NetworkManager* that reads the playerInfo on start and automatically hosts the server or 
@@ -63,9 +67,9 @@ It relies on three files:
 - #### ServerLoadingScene.unity
   The starting scene for all minigames.  
   It contains the GameServer object and shows a loading screen, while the client is connecting.
-- #### PlayerInfo.cs  
-  Represents data that is transfered between the framework and the minigame.  
-  Is written into a JSON and stored at a set location.
+- #### SimpleJSON.cs  
+  Simple JSON framework for writing and reading files for communication between framework and minigame ([Source](https://pypi.org/project/simplejson/)).
+
 
 The newest version of these files can be found here: https://www.dropbox.com/home/UnityData  
 The example implementation from the video can be found here: https://github.com/jsbn60-sys/UnityExample
