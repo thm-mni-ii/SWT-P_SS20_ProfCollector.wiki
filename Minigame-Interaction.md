@@ -1,4 +1,4 @@
-# Networking
+# Minigame Interaction
 ## Idea
 The framework is supposed to act as a launcher for the minigames.  
 For each of these minigames a subserver is created that handles networking between clients.
@@ -51,12 +51,14 @@ This means that there will be a new git repository, that stores the current rele
 in the given structure.  
 For this only the path to the .exe of the game had to be updated.  
 
+### 1.2 Solution
+The previous structure is not changed. The only update that is made is the [Customizable Room System](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/CRS-(Customizable-Room-System)), which is described on its own wiki page.
 
 ## Implementation
 The implementation of the system is shown in the following videos:  
 1. https://www.youtube.com/watch?v=b-6ObHm_GGI (Initial Idea)
 2. https://www.youtube.com/watch?v=8e3KgSs9_Qc&ab_channel=JohnBeinecke (Update)
-3. https://www.youtube.com/watch?v=U71ITH78-GU&ab_channel=JohnBeinecke (CRM)
+3. https://www.youtube.com/watch?v=U71ITH78-GU&ab_channel=JohnBeinecke (CRS)
 
 It relies on three files:
 - #### GameServer.cs:  
