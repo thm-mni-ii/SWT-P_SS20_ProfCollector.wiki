@@ -6,6 +6,8 @@
 * [Basic Use-Cases](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Basic-Use-Cases)
 * [Diagrams](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Diagrams)
 * [UI Mockups](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/UI-Mockups)
+
+### Features
 * [Networking](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Networking)
 * [Room System](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Room-System)
 * [CRM](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/CRS-(Customizable-Room-System))
