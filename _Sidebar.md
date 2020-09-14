@@ -33,6 +33,6 @@
 
 ### Docs related
 
-* [Tags](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
+* [Tags](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/XML-Documentation)
 * [Framework-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
 * [ProfCollector-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
