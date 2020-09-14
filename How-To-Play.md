@@ -1,8 +1,8 @@
 # Preview of the ProfCollector
 
-![prof0](https://user-images.githubusercontent.com/64591089/93038132-76d37500-f644-11ea-82eb-0c3b7f993238.png)<br>
-<sub align="center"> **Here you can see the starting situation**</sub> <br>
-<br>
+![prof0](https://user-images.githubusercontent.com/64591089/93038132-76d37500-f644-11ea-82eb-0c3b7f993238.png)
+
+             Here you can see the starting situation
 
 
 **<ins>Game explanation:</ins>**
@@ -18,14 +18,14 @@
 <br>
 
 
-![prof1](https://user-images.githubusercontent.com/64591089/93038270-d598ee80-f644-11ea-9ce1-6dbe002ecf01.png) <br>
-<sub align="center"> **Player pressed T - CardPopup shows**</sub> <br>
-<br><br>
+![prof1](https://user-images.githubusercontent.com/64591089/93038270-d598ee80-f644-11ea-9ce1-6dbe002ecf01.png)
 
-![prof2](https://user-images.githubusercontent.com/64591089/93038397-26a8e280-f645-11ea-9fbf-baf2cb25b241.png) <br>
-<sub align="center"> **The left player won the round**</sub> <br>
-<br><br>
+             Player pressed T - CardPopup shows
 
-![prof3](https://user-images.githubusercontent.com/64591089/93038571-aa62cf00-f645-11ea-8818-50131c8c8a22.png) <br>
-<sub align="center"> **Bet situation!**</sub> <br>
-<br>
+![prof2](https://user-images.githubusercontent.com/64591089/93038397-26a8e280-f645-11ea-9fbf-baf2cb25b241.png) 
+
+             The left player won the round
+
+![prof3](https://user-images.githubusercontent.com/64591089/93038571-aa62cf00-f645-11ea-8818-50131c8c8a22.png)
+
+             Bet situation!
