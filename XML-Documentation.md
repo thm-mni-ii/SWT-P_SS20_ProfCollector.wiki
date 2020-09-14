@@ -1,5 +1,7 @@
 ### Tags
 
+### Be aware: this are only standard usages, with the tool we use (Doxygen) you need to write your tags with \ like "\author"
+
 * \<summary\> : used to describe type or Member (Class)
 
 * \<remarks\> : used as complement description (Details) 
