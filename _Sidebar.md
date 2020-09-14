@@ -15,7 +15,7 @@
 ### ProfCollector
 
 * [How To Play](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/How-To-Play)
-* [Game Rules of tump games](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
+* [Game Rules of trump games](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules-of-trump-games)
 
 ### Technical
 * [Mirror](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Mirror)
