@@ -30,3 +30,9 @@
 * [6. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/6.-Sprint)
 * [7. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/7.-Sprint)
 * [8. Sprint](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/8.-Sprint)
+
+### Docs related
+
+* [Tags](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
+* [Framework-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
+* [ProfCollector-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
