@@ -1,7 +1,7 @@
 ### Tags
 
 ### Be aware: this are only standard usages, with the tool we use (Doxygen) you need to write your tags with \ like "\author"
-
+#### [Here](https://www.doxygen.nl/manual/commands.html) you can find a list of all tags available in Doxygen
 * \<summary\> : used to describe type or Member (Class)
 
 * \<remarks\> : used as complement description (Details) 
