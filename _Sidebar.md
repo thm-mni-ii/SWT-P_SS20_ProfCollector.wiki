@@ -34,5 +34,5 @@
 ### Docs related
 
 * [Tags](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/XML-Documentation)
-* [Framework-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
-* [ProfCollector-Github-Pages](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/1.-Sprint)
+* [Framework-Github-Pages](https://sebastianebenig.github.io/SWT-P_SS20_Framework.github.io/)
+* [ProfCollector-Github-Pages](https://sebastianebenig.github.io/SWT-P_SS20_ProfCollector.github.io/)
