@@ -14,6 +14,7 @@
 
 ### ProfCollector
 
+* [Insight view](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Insight-ProfCollector)
 * [Game Rules](https://github.com/thm-mni-ii/SWT-P_SS20_ProfCollector/wiki/Game-Rules)
 
 ### Technical
